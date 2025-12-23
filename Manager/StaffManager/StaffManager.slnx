@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../../API_QUANLYNHANVIEN/API_QUANLYNHANVIEN.csproj" />
+  <Project Path="ClientStaffManager/ClientStaffManager.csproj" Id="ef13703d-c062-4ff6-9db9-acdb55107044" />
+</Solution>

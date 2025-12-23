@@ -1,0 +1,401 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\Manager\\StaffManager\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|c:\\users\\kuroh.desktop-e4h07cm\\downloads\\doanwindows\\manager\\staffmanager\\clientstaffmanager\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|solutionrelative:clientstaffmanager\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\Manager\\StaffManager\\clientstaffmanager\\schedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|solutionrelative:clientstaffmanager\\schedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\Manager\\StaffManager\\clientstaffmanager\\statistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|solutionrelative:clientstaffmanager\\statistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\Manager\\StaffManager\\clientstaffmanager\\staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|solutionrelative:clientstaffmanager\\staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\Manager\\StaffManager\\clientstaffmanager\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|solutionrelative:clientstaffmanager\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\Manager\\StaffManager\\clientstaffmanager\\controlui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|solutionrelative:clientstaffmanager\\controlui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\Manager\\StaffManager\\clientstaffmanager\\gmail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|solutionrelative:clientstaffmanager\\gmail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\Manager\\StaffManager\\clientstaffmanager\\leaverequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|solutionrelative:clientstaffmanager\\leaverequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2E9E2E8-FA16-0444-DE55-F091A65C450E}|..\\..\\API_QUANLYNHANVIEN\\API_QUANLYNHANVIEN.csproj|c:\\users\\kuroh.desktop-e4h07cm\\downloads\\doanwindows\\api_quanlynhanvien\\controllers\\bangluongcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\Manager\\StaffManager\\clientstaffmanager\\statistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|solutionrelative:clientstaffmanager\\statistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\Manager\\StaffManager\\clientstaffmanager\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|solutionrelative:clientstaffmanager\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2E9E2E8-FA16-0444-DE55-F091A65C450E}|..\\..\\API_QUANLYNHANVIEN\\API_QUANLYNHANVIEN.csproj|c:\\users\\kuroh.desktop-e4h07cm\\downloads\\doanwindows\\api_quanlynhanvien\\models\\dtos\\bangluongtinhluongrangerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\Manager\\StaffManager\\clientstaffmanager\\staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|solutionrelative:clientstaffmanager\\staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\Manager\\StaffManager\\clientstaffmanager\\leaverequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|solutionrelative:clientstaffmanager\\leaverequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2E9E2E8-FA16-0444-DE55-F091A65C450E}|..\\..\\API_QUANLYNHANVIEN\\API_QUANLYNHANVIEN.csproj|c:\\users\\kuroh.desktop-e4h07cm\\downloads\\doanwindows\\api_quanlynhanvien\\models\\dtos\\bangluongtinhluongrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\Manager\\StaffManager\\clientstaffmanager\\statistics.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|solutionrelative:clientstaffmanager\\statistics.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2E9E2E8-FA16-0444-DE55-F091A65C450E}|..\\..\\API_QUANLYNHANVIEN\\API_QUANLYNHANVIEN.csproj|c:\\users\\kuroh.desktop-e4h07cm\\downloads\\doanwindows\\api_quanlynhanvien\\models\\dtos\\bangluongtinhluongrangeallrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\Manager\\StaffManager\\clientstaffmanager\\statistics.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|solutionrelative:clientstaffmanager\\statistics.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2E9E2E8-FA16-0444-DE55-F091A65C450E}|..\\..\\API_QUANLYNHANVIEN\\API_QUANLYNHANVIEN.csproj|c:\\users\\kuroh.desktop-e4h07cm\\downloads\\doanwindows\\api_quanlynhanvien\\models\\dtos\\lichlamviecdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2E9E2E8-FA16-0444-DE55-F091A65C450E}|..\\..\\API_QUANLYNHANVIEN\\API_QUANLYNHANVIEN.csproj|c:\\users\\kuroh.desktop-e4h07cm\\downloads\\doanwindows\\api_quanlynhanvien\\models\\entities\\bangluong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2E9E2E8-FA16-0444-DE55-F091A65C450E}|..\\..\\API_QUANLYNHANVIEN\\API_QUANLYNHANVIEN.csproj|c:\\users\\kuroh.desktop-e4h07cm\\downloads\\doanwindows\\api_quanlynhanvien\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\Manager\\StaffManager\\clientstaffmanager\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|solutionrelative:clientstaffmanager\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\Manager\\StaffManager\\clientstaffmanager\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|solutionrelative:clientstaffmanager\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2E9E2E8-FA16-0444-DE55-F091A65C450E}|..\\..\\API_QUANLYNHANVIEN\\API_QUANLYNHANVIEN.csproj|c:\\users\\kuroh.desktop-e4h07cm\\downloads\\doanwindows\\api_quanlynhanvien\\migrations\\20251220151511_f1110.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d98f7c4d-b652-422c-bcdf-3d0e2b2da2c1}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:789091102:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ControlUI.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\ControlUI.cs",
+              "RelativeDocumentMoniker": "ClientStaffManager\\ControlUI.cs",
+              "ToolTip": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\ControlUI.cs [Design]",
+              "RelativeToolTip": "ClientStaffManager\\ControlUI.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T15:17:38.96Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Gmail.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\Gmail.cs",
+              "RelativeDocumentMoniker": "ClientStaffManager\\Gmail.cs",
+              "ToolTip": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\Gmail.cs [Design]",
+              "RelativeToolTip": "ClientStaffManager\\Gmail.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T15:17:38.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "20251220151511_f1110.cs",
+              "DocumentMoniker": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\API_QUANLYNHANVIEN\\Migrations\\20251220151511_f1110.cs",
+              "RelativeDocumentMoniker": "..\\..\\API_QUANLYNHANVIEN\\Migrations\\20251220151511_f1110.cs",
+              "ToolTip": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\API_QUANLYNHANVIEN\\Migrations\\20251220151511_f1110.cs",
+              "RelativeToolTip": "..\\..\\API_QUANLYNHANVIEN\\Migrations\\20251220151511_f1110.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T15:15:12.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Schedule.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\Schedule.cs",
+              "RelativeDocumentMoniker": "ClientStaffManager\\Schedule.cs",
+              "ToolTip": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\Schedule.cs [Design]",
+              "RelativeToolTip": "ClientStaffManager\\Schedule.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T14:31:38.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Login.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\Login.cs",
+              "RelativeDocumentMoniker": "ClientStaffManager\\Login.cs",
+              "ToolTip": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\Login.cs [Design]",
+              "RelativeToolTip": "ClientStaffManager\\Login.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T14:15:49.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Login.cs",
+              "DocumentMoniker": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\Login.cs",
+              "RelativeDocumentMoniker": "ClientStaffManager\\Login.cs",
+              "ToolTip": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\Login.cs",
+              "RelativeToolTip": "ClientStaffManager\\Login.cs",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAuwJQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T14:15:51.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BangLuongTinhLuongRangeRequest.cs",
+              "DocumentMoniker": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\API_QUANLYNHANVIEN\\Models\\DTOs\\BangLuongTinhLuongRangeRequest.cs",
+              "RelativeDocumentMoniker": "..\\..\\API_QUANLYNHANVIEN\\Models\\DTOs\\BangLuongTinhLuongRangeRequest.cs",
+              "ToolTip": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\API_QUANLYNHANVIEN\\Models\\DTOs\\BangLuongTinhLuongRangeRequest.cs",
+              "RelativeToolTip": "..\\..\\API_QUANLYNHANVIEN\\Models\\DTOs\\BangLuongTinhLuongRangeRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T14:33:31.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Staff.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\Staff.cs",
+              "RelativeDocumentMoniker": "ClientStaffManager\\Staff.cs",
+              "ToolTip": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\Staff.cs [Design]",
+              "RelativeToolTip": "ClientStaffManager\\Staff.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T14:31:38.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Statistics.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\Statistics.cs",
+              "RelativeDocumentMoniker": "ClientStaffManager\\Statistics.cs",
+              "ToolTip": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\Statistics.cs [Design]",
+              "RelativeToolTip": "ClientStaffManager\\Statistics.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T14:05:35.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\Program.cs",
+              "RelativeDocumentMoniker": "ClientStaffManager\\Program.cs",
+              "ToolTip": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\Program.cs",
+              "RelativeToolTip": "ClientStaffManager\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T14:13:31.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "BangLuongTinhLuongRangeAllRequest.cs",
+              "DocumentMoniker": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\API_QUANLYNHANVIEN\\Models\\DTOs\\BangLuongTinhLuongRangeAllRequest.cs",
+              "RelativeDocumentMoniker": "..\\..\\API_QUANLYNHANVIEN\\Models\\DTOs\\BangLuongTinhLuongRangeAllRequest.cs",
+              "ToolTip": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\API_QUANLYNHANVIEN\\Models\\DTOs\\BangLuongTinhLuongRangeAllRequest.cs",
+              "RelativeToolTip": "..\\..\\API_QUANLYNHANVIEN\\Models\\DTOs\\BangLuongTinhLuongRangeAllRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T14:55:01.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Statistics.cs",
+              "DocumentMoniker": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\Statistics.cs",
+              "RelativeDocumentMoniker": "ClientStaffManager\\Statistics.cs",
+              "ToolTip": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\Statistics.cs",
+              "RelativeToolTip": "ClientStaffManager\\Statistics.cs",
+              "ViewState": "AgIAAHcCAAAAAAAAAAAiwJECAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T14:06:10.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LeaveRequest.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\LeaveRequest.cs",
+              "RelativeDocumentMoniker": "ClientStaffManager\\LeaveRequest.cs",
+              "ToolTip": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\LeaveRequest.cs [Design]",
+              "RelativeToolTip": "ClientStaffManager\\LeaveRequest.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T15:08:30.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BangLuongController.cs",
+              "DocumentMoniker": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\API_QUANLYNHANVIEN\\Controllers\\BangLuongController.cs",
+              "RelativeDocumentMoniker": "..\\..\\API_QUANLYNHANVIEN\\Controllers\\BangLuongController.cs",
+              "ToolTip": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\API_QUANLYNHANVIEN\\Controllers\\BangLuongController.cs",
+              "RelativeToolTip": "..\\..\\API_QUANLYNHANVIEN\\Controllers\\BangLuongController.cs",
+              "ViewState": "AgIAAHgBAAAAAAAAAAAkwKUBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T14:03:43.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Statistics.resx",
+              "DocumentMoniker": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\Statistics.resx",
+              "RelativeDocumentMoniker": "ClientStaffManager\\Statistics.resx",
+              "ToolTip": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\Statistics.resx",
+              "RelativeToolTip": "ClientStaffManager\\Statistics.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-12-13T14:09:22.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BangLuongTinhLuongRequest.cs",
+              "DocumentMoniker": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\API_QUANLYNHANVIEN\\Models\\DTOs\\BangLuongTinhLuongRequest.cs",
+              "RelativeDocumentMoniker": "..\\..\\API_QUANLYNHANVIEN\\Models\\DTOs\\BangLuongTinhLuongRequest.cs",
+              "ToolTip": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\API_QUANLYNHANVIEN\\Models\\DTOs\\BangLuongTinhLuongRequest.cs",
+              "RelativeToolTip": "..\\..\\API_QUANLYNHANVIEN\\Models\\DTOs\\BangLuongTinhLuongRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T14:31:18.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "BangLuong.cs",
+              "DocumentMoniker": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\API_QUANLYNHANVIEN\\Models\\Entities\\BangLuong.cs",
+              "RelativeDocumentMoniker": "..\\..\\API_QUANLYNHANVIEN\\Models\\Entities\\BangLuong.cs",
+              "ToolTip": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\API_QUANLYNHANVIEN\\Models\\Entities\\BangLuong.cs",
+              "RelativeToolTip": "..\\..\\API_QUANLYNHANVIEN\\Models\\Entities\\BangLuong.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T14:32:49.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Staff.cs",
+              "DocumentMoniker": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\Staff.cs",
+              "RelativeDocumentMoniker": "ClientStaffManager\\Staff.cs",
+              "ToolTip": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\Staff.cs",
+              "RelativeToolTip": "ClientStaffManager\\Staff.cs",
+              "ViewState": "AgIAAKcCAAAAAAAAAAAjwB8CAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T14:35:28.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LeaveRequest.cs",
+              "DocumentMoniker": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\LeaveRequest.cs",
+              "RelativeDocumentMoniker": "ClientStaffManager\\LeaveRequest.cs",
+              "ToolTip": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\LeaveRequest.cs",
+              "RelativeToolTip": "ClientStaffManager\\LeaveRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T15:08:57.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Statistics.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\Statistics.Designer.cs",
+              "RelativeDocumentMoniker": "ClientStaffManager\\Statistics.Designer.cs",
+              "ToolTip": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\Statistics.Designer.cs",
+              "RelativeToolTip": "ClientStaffManager\\Statistics.Designer.cs",
+              "ViewState": "AgIAAEABAAAAAAAAAAAAwFMBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T14:05:57.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "LichLamViecDto.cs",
+              "DocumentMoniker": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\API_QUANLYNHANVIEN\\Models\\DTOs\\LichLamViecDto.cs",
+              "RelativeDocumentMoniker": "..\\..\\API_QUANLYNHANVIEN\\Models\\DTOs\\LichLamViecDto.cs",
+              "ToolTip": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\API_QUANLYNHANVIEN\\Models\\DTOs\\LichLamViecDto.cs",
+              "RelativeToolTip": "..\\..\\API_QUANLYNHANVIEN\\Models\\DTOs\\LichLamViecDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T14:35:35.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\API_QUANLYNHANVIEN\\appsettings.json",
+              "RelativeDocumentMoniker": "..\\..\\API_QUANLYNHANVIEN\\appsettings.json",
+              "ToolTip": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\API_QUANLYNHANVIEN\\appsettings.json",
+              "RelativeToolTip": "..\\..\\API_QUANLYNHANVIEN\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-11T15:52:47.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "packages.config",
+              "DocumentMoniker": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\packages.config",
+              "RelativeDocumentMoniker": "ClientStaffManager\\packages.config",
+              "ToolTip": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\packages.config",
+              "RelativeToolTip": "ClientStaffManager\\packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-13T14:13:34.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\App.config",
+              "RelativeDocumentMoniker": "ClientStaffManager\\App.config",
+              "ToolTip": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\App.config",
+              "RelativeToolTip": "ClientStaffManager\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-13T14:13:38.792Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

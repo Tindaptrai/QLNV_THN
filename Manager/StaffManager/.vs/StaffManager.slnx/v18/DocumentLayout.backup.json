@@ -1,0 +1,303 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\DoAnWindows\\Manager\\StaffManager\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|C:\\DoAnWindows\\Manager\\StaffManager\\clientstaffmanager\\statistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|solutionrelative:clientstaffmanager\\statistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|C:\\DoAnWindows\\Manager\\StaffManager\\clientstaffmanager\\statistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|solutionrelative:clientstaffmanager\\statistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|C:\\DoAnWindows\\Manager\\StaffManager\\clientstaffmanager\\controlui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|solutionrelative:clientstaffmanager\\controlui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|C:\\DoAnWindows\\Manager\\StaffManager\\clientstaffmanager\\statistics.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|solutionrelative:clientstaffmanager\\statistics.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|c:\\doanwindows\\manager\\staffmanager\\clientstaffmanager\\controlui.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|solutionrelative:clientstaffmanager\\controlui.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|C:\\DoAnWindows\\Manager\\StaffManager\\clientstaffmanager\\gmail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|solutionrelative:clientstaffmanager\\gmail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|C:\\DoAnWindows\\Manager\\StaffManager\\clientstaffmanager\\globalstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|solutionrelative:clientstaffmanager\\globalstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|C:\\DoAnWindows\\Manager\\StaffManager\\clientstaffmanager\\controlui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|solutionrelative:clientstaffmanager\\controlui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|C:\\DoAnWindows\\Manager\\StaffManager\\clientstaffmanager\\authsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|solutionrelative:clientstaffmanager\\authsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|C:\\DoAnWindows\\Manager\\StaffManager\\clientstaffmanager\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|solutionrelative:clientstaffmanager\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|C:\\DoAnWindows\\Manager\\StaffManager\\clientstaffmanager\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|solutionrelative:clientstaffmanager\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|C:\\DoAnWindows\\Manager\\StaffManager\\clientstaffmanager\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|solutionrelative:clientstaffmanager\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|C:\\DoAnWindows\\Manager\\StaffManager\\clientstaffmanager\\resources\\logo cmyk-03.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|solutionrelative:clientstaffmanager\\resources\\logo cmyk-03.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|C:\\DoAnWindows\\Manager\\StaffManager\\clientstaffmanager\\gmail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|solutionrelative:clientstaffmanager\\gmail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|C:\\DoAnWindows\\Manager\\StaffManager\\clientstaffmanager\\gmail.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|solutionrelative:clientstaffmanager\\gmail.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|C:\\DoAnWindows\\Manager\\StaffManager\\clientstaffmanager\\leaverequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|solutionrelative:clientstaffmanager\\leaverequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|C:\\DoAnWindows\\Manager\\StaffManager\\clientstaffmanager\\leaverequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EF13703D-C062-4FF6-9DB9-ACDB55107044}|ClientStaffManager\\ClientStaffManager.csproj|solutionrelative:clientstaffmanager\\leaverequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d98f7c4d-b652-422c-bcdf-3d0e2b2da2c1}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Login.cs",
+              "DocumentMoniker": "C:\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\Login.cs",
+              "RelativeDocumentMoniker": "ClientStaffManager\\Login.cs",
+              "ToolTip": "C:\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\Login.cs",
+              "RelativeToolTip": "ClientStaffManager\\Login.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAkwIwAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T14:30:43.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Login.cs [Design]",
+              "DocumentMoniker": "C:\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\Login.cs",
+              "RelativeDocumentMoniker": "ClientStaffManager\\Login.cs",
+              "ToolTip": "C:\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\Login.cs [Design]",
+              "RelativeToolTip": "ClientStaffManager\\Login.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T14:30:41.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\Program.cs",
+              "RelativeDocumentMoniker": "ClientStaffManager\\Program.cs",
+              "ToolTip": "C:\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\Program.cs",
+              "RelativeToolTip": "ClientStaffManager\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T14:30:09.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Statistics.cs",
+              "DocumentMoniker": "C:\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\Statistics.cs",
+              "RelativeDocumentMoniker": "ClientStaffManager\\Statistics.cs",
+              "ToolTip": "C:\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\Statistics.cs",
+              "RelativeToolTip": "ClientStaffManager\\Statistics.cs",
+              "ViewState": "AgIAADgBAAAAAAAAAAAqwGQBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T12:35:43.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Statistics.cs [Design]",
+              "DocumentMoniker": "C:\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\Statistics.cs",
+              "RelativeDocumentMoniker": "ClientStaffManager\\Statistics.cs",
+              "ToolTip": "C:\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\Statistics.cs [Design]",
+              "RelativeToolTip": "ClientStaffManager\\Statistics.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T12:35:42.1Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ControlUI.cs",
+              "DocumentMoniker": "C:\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\ControlUI.cs",
+              "RelativeDocumentMoniker": "ClientStaffManager\\ControlUI.cs",
+              "ToolTip": "C:\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\ControlUI.cs",
+              "RelativeToolTip": "ClientStaffManager\\ControlUI.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T16:37:43.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Statistics.Designer.cs",
+              "DocumentMoniker": "C:\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\Statistics.Designer.cs",
+              "RelativeDocumentMoniker": "ClientStaffManager\\Statistics.Designer.cs",
+              "ToolTip": "C:\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\Statistics.Designer.cs",
+              "RelativeToolTip": "ClientStaffManager\\Statistics.Designer.cs",
+              "ViewState": "AgIAAGQBAAAAAAAAAAAQwIMBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T12:38:35.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ControlUI.cs [Design]",
+              "DocumentMoniker": "C:\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\ControlUI.cs",
+              "RelativeDocumentMoniker": "ClientStaffManager\\ControlUI.cs",
+              "ToolTip": "C:\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\ControlUI.cs [Design]",
+              "RelativeToolTip": "ClientStaffManager\\ControlUI.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T14:35:03.65Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AuthSession.cs",
+              "DocumentMoniker": "C:\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\AuthSession.cs",
+              "RelativeDocumentMoniker": "ClientStaffManager\\AuthSession.cs",
+              "ToolTip": "C:\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\AuthSession.cs",
+              "RelativeToolTip": "ClientStaffManager\\AuthSession.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T14:30:03.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Gmail.cs",
+              "DocumentMoniker": "C:\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\Gmail.cs",
+              "RelativeDocumentMoniker": "ClientStaffManager\\Gmail.cs",
+              "ToolTip": "C:\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\Gmail.cs",
+              "RelativeToolTip": "ClientStaffManager\\Gmail.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAiwFwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T12:21:44.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GlobalState.cs",
+              "DocumentMoniker": "C:\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\GlobalState.cs",
+              "RelativeDocumentMoniker": "ClientStaffManager\\GlobalState.cs",
+              "ToolTip": "C:\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\GlobalState.cs",
+              "RelativeToolTip": "ClientStaffManager\\GlobalState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T14:36:03.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ControlUI.resx",
+              "DocumentMoniker": "C:\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\ControlUI.resx",
+              "RelativeDocumentMoniker": "ClientStaffManager\\ControlUI.resx",
+              "ToolTip": "C:\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\ControlUI.resx",
+              "RelativeToolTip": "ClientStaffManager\\ControlUI.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-12-11T14:46:34.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "logo CMYK-03.png - PNG [1142x1125, 32 bit, PNG]",
+              "DocumentMoniker": "C:\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\Resources\\logo CMYK-03.png",
+              "RelativeDocumentMoniker": "ClientStaffManager\\Resources\\logo CMYK-03.png",
+              "ToolTip": "C:\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\Resources\\logo CMYK-03.png - PNG [1142x1125, 32 bit, PNG]",
+              "RelativeToolTip": "ClientStaffManager\\Resources\\logo CMYK-03.png - PNG [1142x1125, 32 bit, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-12-11T14:30:04.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Gmail.Designer.cs",
+              "DocumentMoniker": "C:\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\Gmail.Designer.cs",
+              "RelativeDocumentMoniker": "ClientStaffManager\\Gmail.Designer.cs",
+              "ToolTip": "C:\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\Gmail.Designer.cs",
+              "RelativeToolTip": "ClientStaffManager\\Gmail.Designer.cs",
+              "ViewState": "AgIAAEUBAAAAAAAAAAAAAGkBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T12:25:02.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Gmail.cs [Design]",
+              "DocumentMoniker": "C:\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\Gmail.cs",
+              "RelativeDocumentMoniker": "ClientStaffManager\\Gmail.cs",
+              "ToolTip": "C:\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\Gmail.cs [Design]",
+              "RelativeToolTip": "ClientStaffManager\\Gmail.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T12:21:41.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LeaveRequest.cs",
+              "DocumentMoniker": "C:\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\LeaveRequest.cs",
+              "RelativeDocumentMoniker": "ClientStaffManager\\LeaveRequest.cs",
+              "ToolTip": "C:\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\LeaveRequest.cs",
+              "RelativeToolTip": "ClientStaffManager\\LeaveRequest.cs",
+              "ViewState": "AgIAAP8AAAAAAAAAAAAcwCoBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T12:11:52.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LeaveRequest.cs [Design]",
+              "DocumentMoniker": "C:\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\LeaveRequest.cs",
+              "RelativeDocumentMoniker": "ClientStaffManager\\LeaveRequest.cs",
+              "ToolTip": "C:\\DoAnWindows\\Manager\\StaffManager\\ClientStaffManager\\LeaveRequest.cs [Design]",
+              "RelativeToolTip": "ClientStaffManager\\LeaveRequest.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T12:11:49.739Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

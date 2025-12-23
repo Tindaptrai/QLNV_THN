@@ -1,0 +1,16 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "..\\..\\API_QUANLYNHANVIEN\\API_QUANLYNHANVIEN.csproj",
+        "Action": "Start",
+        "DebugTarget": "http"
+      },
+      {
+        "Path": "ClientStaffManager\\ClientStaffManager.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
