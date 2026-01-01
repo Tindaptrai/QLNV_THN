@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "EC550AJeBZw=",
+  "dgSpecHash": "PFJjWqij9lU=",
   "success": true,
-  "projectFilePath": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\API_QUANLYNHANVIEN\\API_QUANLYNHANVIEN.csproj",
+  "projectFilePath": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Desktop\\DoAnWindows\\DoAnWindows\\API_QUANLYNHANVIEN\\API_QUANLYNHANVIEN.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\kuroh.DESKTOP-E4H07CM\\.nuget\\packages\\azure.core\\1.47.1\\azure.core.1.47.1.nupkg.sha512",
     "C:\\Users\\kuroh.DESKTOP-E4H07CM\\.nuget\\packages\\azure.identity\\1.14.2\\azure.identity.1.14.2.nupkg.sha512",

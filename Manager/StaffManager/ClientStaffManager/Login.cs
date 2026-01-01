@@ -8,8 +8,10 @@ namespace ClientStaffManager
 {
     public partial class Login : Form
     {
-        private const string BASE_URL_API = "http://localhost:5095/";
+        private int _failedCount = 0;
+        private const int MAX_FAILED = 3;
 
+        private const string BASE_URL_API = "http://localhost:5095/";
         private static readonly HttpClient _httpClient;
 
         // Khoi tao http client
@@ -55,9 +57,45 @@ namespace ClientStaffManager
             this.AcceptButton = this.btnClickLogin;
         }
 
+        // ====== THẤT BẠI -> +1 LẦN, ĐỦ 3 LẦN THOÁT APP ======
+        // Không hiển thị số lần sai cho người dùng
+        private void HandleLoginFailed(bool showExitMessage = true)
+        {
+            _failedCount++;
+
+            MessageBox.Show(
+                "Sai tài khoản hoặc mật khẩu.",
+                "Đăng nhập thất bại",
+                MessageBoxButtons.OK,
+                MessageBoxIcon.Warning);
+
+            if (_failedCount >= MAX_FAILED)
+            {
+                if (showExitMessage)
+                {
+                    MessageBox.Show(
+                        "Chương trình sẽ thoát.",
+                        "Cảnh báo",
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Stop);
+                }
+
+                Application.Exit();
+            }
+        }
+
+        // .NET Framework không có Contains(..., StringComparison)
+        private bool ContainsIgnoreCase(string source, string value)
+        {
+            if (string.IsNullOrEmpty(source) || string.IsNullOrEmpty(value))
+                return false;
+
+            return source.IndexOf(value, StringComparison.OrdinalIgnoreCase) >= 0;
+        }
+
         private async void btnClickLogin_Click(object sender, EventArgs e)
         {
-            var username = txtUsernam.Text.Trim();
+            var username = txtUsernam.Text.Trim();   // giữ nguyên theo code bạn
             var password = txtPassword.Text.Trim();
 
             if (string.IsNullOrEmpty(username) || string.IsNullOrEmpty(password))
@@ -100,6 +138,9 @@ namespace ClientStaffManager
                         return;
                     }
 
+                    // ====== ĐĂNG NHẬP ĐÚNG -> RESET ĐẾM SAI ======
+                    _failedCount = 0;
+
                     AuthSession.Token = loginResp.Token;
                     AuthSession.Username = loginResp.Username;
                     AuthSession.ExpiresAt = loginResp.ExpiresAt;
@@ -114,13 +155,29 @@ namespace ClientStaffManager
                 else
                 {
                     var error = await response.Content.ReadAsStringAsync();
-                    MessageBox.Show(
-                        $"Đăng nhập thất bại ({(int)response.StatusCode}).\nServer: {error}",
-                        "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    error = (error ?? "").Trim();
+
+                    // Nếu server báo bị khoá thì hiển thị rõ (không tính vào 3 lần sai nếu bạn muốn)
+                    if (ContainsIgnoreCase(error, "bị khoá") ||
+                        ContainsIgnoreCase(error, "khoá") ||
+                        ContainsIgnoreCase(error, "Thử lại"))
+                    {
+                        MessageBox.Show(
+                            string.IsNullOrWhiteSpace(error) ? "Tài khoản đang bị khóa. Vui lòng thử lại sau." : error,
+                            "Tài khoản bị khóa",
+                            MessageBoxButtons.OK,
+                            MessageBoxIcon.Warning);
+
+                        return; // không tính vào 3 lần sai
+                    }
+
+                    // Các lỗi còn lại (400 regex / 401 sai pass / ...) -> coi là login fail
+                    HandleLoginFailed();
                 }
             }
             catch (HttpRequestException ex)
             {
+                // Lỗi kết nối: KHÔNG tính là 1 lần sai (khuyến nghị)
                 MessageBox.Show(
                     "Không kết nối được đến API.\n" +
                     "Kiểm tra lại địa chỉ server và xem API đã chạy chưa.\n\n" +

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\API_QUANLYNHANVIEN\\API_QUANLYNHANVIEN.csproj": {}
+    "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Desktop\\DoAnWindows\\DoAnWindows\\API_QUANLYNHANVIEN\\API_QUANLYNHANVIEN.csproj": {}
   },
   "projects": {
-    "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\API_QUANLYNHANVIEN\\API_QUANLYNHANVIEN.csproj": {
+    "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Desktop\\DoAnWindows\\DoAnWindows\\API_QUANLYNHANVIEN\\API_QUANLYNHANVIEN.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\API_QUANLYNHANVIEN\\API_QUANLYNHANVIEN.csproj",
+        "projectUniqueName": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Desktop\\DoAnWindows\\DoAnWindows\\API_QUANLYNHANVIEN\\API_QUANLYNHANVIEN.csproj",
         "projectName": "API_QUANLYNHANVIEN",
-        "projectPath": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\API_QUANLYNHANVIEN\\API_QUANLYNHANVIEN.csproj",
+        "projectPath": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Desktop\\DoAnWindows\\DoAnWindows\\API_QUANLYNHANVIEN\\API_QUANLYNHANVIEN.csproj",
         "packagesPath": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Downloads\\DoAnWindows\\API_QUANLYNHANVIEN\\obj\\",
+        "outputPath": "C:\\Users\\kuroh.DESKTOP-E4H07CM\\Desktop\\DoAnWindows\\DoAnWindows\\API_QUANLYNHANVIEN\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

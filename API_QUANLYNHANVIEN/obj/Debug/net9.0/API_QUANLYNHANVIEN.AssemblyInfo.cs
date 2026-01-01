@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("API_QUANLYNHANVIEN")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6178cbbef2ea9eaa0f8852588b3a4abc39be7e5c")]
 [assembly: System.Reflection.AssemblyProductAttribute("API_QUANLYNHANVIEN")]
 [assembly: System.Reflection.AssemblyTitleAttribute("API_QUANLYNHANVIEN")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

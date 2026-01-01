@@ -57,9 +57,6 @@ namespace ClientStaffManager
             this.panelTotal = new System.Windows.Forms.Panel();
             this.lblTotalSummary = new System.Windows.Forms.Label();
             this.lblTotalTitle = new System.Windows.Forms.Label();
-            this.panelNotes = new System.Windows.Forms.Panel();
-            this.txtNotes = new System.Windows.Forms.TextBox();
-            this.lblNotes = new System.Windows.Forms.Label();
             this.btnExportExcel = new System.Windows.Forms.Button();
             this.button3 = new System.Windows.Forms.Button();
             this.panelEmployee.SuspendLayout();
@@ -67,7 +64,6 @@ namespace ClientStaffManager
             ((System.ComponentModel.ISupportInitialize)(this.chartBar)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.chartPie)).BeginInit();
             this.panelTotal.SuspendLayout();
-            this.panelNotes.SuspendLayout();
             this.SuspendLayout();
             // 
             // button7
@@ -291,33 +287,6 @@ namespace ClientStaffManager
             this.lblTotalTitle.TabIndex = 0;
             this.lblTotalTitle.Text = "Total";
             // 
-            // panelNotes
-            // 
-            this.panelNotes.BackColor = System.Drawing.SystemColors.ControlLightLight;
-            this.panelNotes.Controls.Add(this.txtNotes);
-            this.panelNotes.Controls.Add(this.lblNotes);
-            this.panelNotes.Location = new System.Drawing.Point(827, 69);
-            this.panelNotes.Name = "panelNotes";
-            this.panelNotes.Size = new System.Drawing.Size(383, 75);
-            this.panelNotes.TabIndex = 13;
-            // 
-            // txtNotes
-            // 
-            this.txtNotes.Location = new System.Drawing.Point(22, 38);
-            this.txtNotes.Name = "txtNotes";
-            this.txtNotes.Size = new System.Drawing.Size(343, 20);
-            this.txtNotes.TabIndex = 1;
-            // 
-            // lblNotes
-            // 
-            this.lblNotes.AutoSize = true;
-            this.lblNotes.Font = new System.Drawing.Font("Times New Roman", 12F);
-            this.lblNotes.Location = new System.Drawing.Point(162, 6);
-            this.lblNotes.Name = "lblNotes";
-            this.lblNotes.Size = new System.Drawing.Size(55, 19);
-            this.lblNotes.TabIndex = 0;
-            this.lblNotes.Text = "Ghi chú";
-            // 
             // btnExportExcel
             // 
             this.btnExportExcel.Location = new System.Drawing.Point(918, 13);
@@ -348,7 +317,6 @@ namespace ClientStaffManager
             this.Controls.Add(this.panelTotal);
             this.Controls.Add(this.chartPie);
             this.Controls.Add(this.chartBar);
-            this.Controls.Add(this.panelNotes);
             this.Controls.Add(this.panelStatisticType);
             this.Controls.Add(this.panelEmployee);
             this.Controls.Add(this.btnApplyFilter);
@@ -372,8 +340,6 @@ namespace ClientStaffManager
             ((System.ComponentModel.ISupportInitialize)(this.chartPie)).EndInit();
             this.panelTotal.ResumeLayout(false);
             this.panelTotal.PerformLayout();
-            this.panelNotes.ResumeLayout(false);
-            this.panelNotes.PerformLayout();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -405,9 +371,6 @@ namespace ClientStaffManager
         private System.Windows.Forms.Panel panelTotal;
         private System.Windows.Forms.Label lblTotalTitle;
         private System.Windows.Forms.Label lblTotalSummary;
-        private System.Windows.Forms.Panel panelNotes;
-        private System.Windows.Forms.TextBox txtNotes;
-        private System.Windows.Forms.Label lblNotes;
 
         private System.Windows.Forms.Button btnExportExcel;
         private System.Windows.Forms.Button button3;

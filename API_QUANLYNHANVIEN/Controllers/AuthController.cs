@@ -9,6 +9,7 @@ using System.IdentityModel.Tokens.Jwt;
 using System.Security.Claims;
 using System.Text;
 using System.Linq;
+using System.Text.RegularExpressions;
 
 // Alias cho BCrypt
 using BCryptNet = BCrypt.Net.BCrypt;
@@ -118,6 +119,29 @@ namespace API_QUANLYNHANVIEN.Controllers
             if (!ModelState.IsValid)
                 return BadRequest(ModelState);
 
+            // =========================
+            // CHỐNG KÝ TỰ LẠ + URL ENCODE (Defense-in-depth)
+            // =========================
+            // 1) Chặn URL-encode kiểu %27, %2f, %3D... và '+'
+            if (ContainsUrlEncoded(model.Username) || ContainsUrlEncoded(model.Password))
+                return BadRequest("Dữ liệu đăng nhập không hợp lệ (phát hiện URL-encode).");
+
+            // 2) Chặn khoảng trắng / ký tự điều khiển
+            if (HasControlOrWhitespace(model.Username) || HasControlOrWhitespace(model.Password))
+                return BadRequest("Dữ liệu đăng nhập không hợp lệ (chứa khoảng trắng/ký tự điều khiển).");
+
+            // 3) Regex allow-list (đảm bảo chỉ nhận ký tự hợp lệ)
+            // Username: chữ/số và . _ - @
+            if (!IsSafeUsername(model.Username))
+                return BadRequest("Username chứa ký tự không hợp lệ.");
+
+            // Password: chữ/số + 1 số ký tự đặc biệt phổ biến (cố tình không cho '%')
+            if (!IsSafePassword(model.Password))
+                return BadRequest("Password chứa ký tự không hợp lệ.");
+
+            // =========================
+            // Tìm tài khoản
+            // =========================
             var admin = await _context.Admins
                 .Include(a => a.VaiTro)
                 .FirstOrDefaultAsync(a => a.TenDangNhap == model.Username && a.IsActive);
@@ -263,6 +287,52 @@ namespace API_QUANLYNHANVIEN.Controllers
             var handler = new JwtSecurityTokenHandler();
             var token = handler.CreateToken(tokenDescriptor);
             return handler.WriteToken(token);
+        }
+
+        // =========================
+        //      INPUT VALIDATION
+        // =========================
+
+        // Chặn URL-encode kiểu %xx và '+'
+        private static bool ContainsUrlEncoded(string s)
+        {
+            if (string.IsNullOrEmpty(s)) return false;
+
+            // %2f, %27, %3D... (bất kỳ %xx)
+            if (Regex.IsMatch(s, "%[0-9A-Fa-f]{2}")) return true;
+
+            // nhiều tool URL-encode space thành '+'
+            if (s.Contains('+')) return true;
+
+            return false;
+        }
+
+        // Chặn ký tự điều khiển và khoảng trắng
+        private static bool HasControlOrWhitespace(string s)
+        {
+            if (string.IsNullOrEmpty(s)) return true;
+
+            foreach (var ch in s)
+            {
+                if (char.IsControl(ch) || char.IsWhiteSpace(ch))
+                    return true;
+            }
+            return false;
+        }
+
+        // Username allow-list: chữ/số và . _ - @ (3-32)
+        private static bool IsSafeUsername(string username)
+        {
+            return !string.IsNullOrEmpty(username)
+                   && Regex.IsMatch(username, @"^[A-Za-z0-9._@-]{3,32}$");
+        }
+
+        // Password allow-list: chữ/số + ký tự đặc biệt phổ biến, KHÔNG cho '%'
+        // (8-64)
+        private static bool IsSafePassword(string password)
+        {
+            return !string.IsNullOrEmpty(password)
+                   && Regex.IsMatch(password, @"^[A-Za-z0-9!@#$\^&*\(\)_+\-=\[\]{};':""\\|,.<>\/\?]{8,64}$");
         }
     }
 }
